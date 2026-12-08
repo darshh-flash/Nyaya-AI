@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Nyaya AI | Legal Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <script defer
+        src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js">
+    </script>
+
+    <script defer
+        src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js">
+    </script>
+
+    <script defer src="/static/script.js"></script>
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <span class="logo">⚖</span>
+            <h2>Nyaya AI</h2>
+        </div>
+
+        <p class="subtitle">
+            Legal Intelligence Platform
+        </p>
+
+        <button id="new-chat" class="new-chat">
+            + New Chat
+        </button>
+        <a href="/document-analysis"
+   class="new-chat"
+   style="display: block;
+          text-align: center;
+          text-decoration: none;
+          margin-top: 12px;">
+    Analyze PDF
+</a>
+
+        <section class="saved-chats" aria-label="Saved conversations">
+            <h3>Saved conversations</h3>
+            <label class="save-toggle">
+                <input type="checkbox" id="save-chat-toggle" disabled>
+                Save chats on this device
+            </label>
+            <p class="history-note">Optional local storage. Avoid entering sensitive personal information. Changing this setting starts a new chat.</p>
+            <p id="history-status" class="history-note" role="status">Loading history...</p>
+            <div id="chat-list" class="chat-list"></div>
+        </section>
+
+        <div class="sidebar-info">
+            <h3>Explore Legal Topics</h3>
+            <button class="topic"
+                data-question="Explain fundamental rights in India">
+                Fundamental Rights
+            </button>
+
+            <button class="topic"
+                data-question="Explain consumer rights in India">
+                Consumer Protection
+            </button>
+
+            <button class="topic"
+                data-question="Explain the Indian Constitution">
+                Indian Constitution
+            </button>
+
+            <button class="topic"
+                data-question="Difference between civil and criminal law">
+                Civil & Criminal Law
+            </button>
+        </div>
+
+        <div class="sidebar-footer">
+            <span class="status-dot"></span>
+            Powered by Groq
+        </div>
+
+    </aside>
+
+    <main class="main-container">
+
+        <header class="header">
+            <div>
+                <h2>Legal Assistant</h2>
+                <p>Understand your rights with AI</p>
+            </div>
+
+            <span class="version">Nyaya AI v1.0</span>
+        </header>
+
+        <section id="chat-box" class="chat-box"
+                 aria-live="polite">
+
+            <div id="welcome" class="welcome">
+
+                <div class="welcome-logo">⚖</div>
+
+                <h1>Justice starts with knowledge.</h1>
+
+                <p>
+                    Ask questions about Indian laws,
+                    legal rights and constitutional provisions.
+                </p>
+
+                <div class="suggestions">
+
+                    <button class="suggestion"
+                        data-question="Explain Article 21 of the Indian Constitution">
+                        <span>📖</span>
+                        <strong>Article 21</strong>
+                        <small>Right to life and liberty</small>
+                    </button>
+
+                    <button class="suggestion"
+                        data-question="What are consumer rights in India?">
+                        <span>🛡️</span>
+                        <strong>Consumer Rights</strong>
+                        <small>Understand your protections</small>
+                    </button>
+
+                    <button class="suggestion"
+                        data-question="What is an FIR and how does it work?">
+                        <span>⚖️</span>
+                        <strong>What is an FIR?</strong>
+                        <small>Understand legal procedures</small>
+                    </button>
+
+                    <button class="suggestion"
+                        data-question="Explain the fundamental rights of Indian citizens">
+                        <span>🏛️</span>
+                        <strong>Fundamental Rights</strong>
+                        <small>Know your constitutional rights</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="input-area">
+
+            <div class="language-controls">
+                <label for="answer-language">Answer language</label>
+                <select id="answer-language">
+                    <option value="auto" selected>Auto detect</option>
+                    <option value="en">English</option>
+                    <option value="kn" lang="kn">ಕನ್ನಡ (Kannada)</option>
+                    <option value="hi" lang="hi">हिन्दी (Hindi)</option>
+                </select>
+            </div>
+
+            <form id="chat-form" class="input-container">
+
+                <textarea
+                    id="question-input"
+                    placeholder="Ask your legal question..."
+                    rows="1"
+                    maxlength="5000"
+                    aria-label="Legal question"
+                    required></textarea>
+
+                <button id="send-button" type="submit">
+                    Send ➤
+                </button>
+
+            </form>
+
+            <p class="disclaimer">
+                Nyaya AI provides AI-generated legal information,
+                not professional legal advice.
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>

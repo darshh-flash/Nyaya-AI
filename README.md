@@ -3,7 +3,6 @@
 
 Nyaya AI is a Python and FastAPI prototype that helps users understand selected Karnataka legal documents. It combines document retrieval, page-level references, language routing and a Groq-hosted large language model. A separate document analysis feature summarizes uploaded PDFs, extracts key clauses and answers questions about the uploaded document.
 
-> **Disclaimer:** This project provides AI-generated legal information, not legal advice. It does not guarantee completeness, current law, legal accuracy or an outcome. Verify each claim against the original document and appropriate authoritative sources.
 
 ## Features
 

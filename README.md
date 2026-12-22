@@ -1,4 +1,10 @@
 # Nyaya AI
+
+**[Open Nyaya AI on Streamlit](https://darshan-nyaya-ai.streamlit.app/)**
+
+Select **Browse the Acts** to search 668 passages from three Karnataka Acts by keyword and PDF page. Try “heritable” in the Land Reforms Act. If Streamlit is asleep, wake it and wait for the app to load.
+
+The [Streamlit app](cloud/nyaya.py) uses the Python backend directly. Chat and PDF analysis require the host’s GROQ_API_KEY in Streamlit Secrets. Use only public sample documents. Questions and relevant text are sent to Groq. The FastAPI setup and deployment limitations below describe the separate local server.
 ### Retrieval-augmented legal information assistant
 
 Nyaya AI is a Python and FastAPI prototype that helps users understand selected Karnataka legal documents. It combines document retrieval, page-level references, language routing and a Groq-hosted large language model. A separate document analysis feature summarizes uploaded PDFs, extracts key clauses and answers questions about the uploaded document.

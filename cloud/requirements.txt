@@ -1,0 +1,5 @@
+streamlit>=1.46,<2
+qdrant-client[fastembed]>=1.15,<2
+groq>=1,<2
+python-dotenv>=1,<2
+pypdf>=6,<8
